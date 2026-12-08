@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google tag (Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NMBSPMCB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+    if (a) gtag('event', 'generate_lead', { method: 'whatsapp', page_path: location.pathname, link_text: (a.textContent || '').trim().slice(0, 60) });
+  });
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -268,6 +279,7 @@
 
   <footer>
     © Jicelma Silva · Terapeuta Emocional TRG
-  </footer>
+  <p style="text-align:center;font-size:12px;opacity:.8;margin-top:10px;">Este site usa o Google Analytics para contar visitas de forma anônima e melhorar o conteúdo. Nenhum dado de saúde é coletado.</p>
+</footer>
 </body>
 </html>
